@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pulse IA &middot; 29-11-2026</title>
+<title>Pulse IA &middot; 30-11-2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -81,123 +81,115 @@ footer a{text-decoration:underline;text-decoration-color:var(--sun);text-underli
 <header><div class="wrap">
   <div class="bar"><span class="eyebrow">Pulse IA &middot; boletim de intelig&ecirc;ncia artificial</span><button class="toggle" type="button" aria-pressed="false">Ver original (EN)</button></div>
   <h1>Pulse <em>IA</em></h1>
-  <p class="date">domingo, <b>29 de novembro de 2026</b></p>
+  <p class="date">segunda-feira, <b>30 de novembro de 2026</b></p>
   
   <div class="lede">
-    <div><h2>Custo e contexto viram o gargalo dos agentes: de Uber a T-Mobile, empresas aprendem a limitar o que a IA l&#234; e gasta</h2><p>A semana mostra empresas ajustando o uso de IA em produ&#231;&#227;o: Uber e Snowflake imp&#245;em limites de gasto, e a T-Mobile descobriu que dar mais contexto &#224; IA piorou as respostas. Em modelos, arquiteturas de camadas repetidas (looped) ganham espa&#231;o com GLM-5.4 e Inkling 2 Mini, e o MCP passa a entregar skills a agentes. Na pesquisa, mem&#243;ria, gerenciamento de contexto e avalia&#231;&#227;o de agentes dominam o arXiv.</p></div>
-    <div class="stats"><div><strong>7</strong>destaques</div><div><strong>14</strong>no radar</div></div>
+    <div><h2>Agentes em produ&#231;&#227;o esbarram em custo, privacidade e governan&#231;a — e modelos menores ganham espa&#231;o</h2><p>A semana mostra o mercado migrando do deslumbramento para a opera&#231;&#227;o: empresas medem o custo real de agentes, cobram provas de privacidade e discutem quem revisa o c&#243;digo gerado por IA. Em paralelo, novos modelos como GLM-5.4 e Inkling 2 Mini apostam em efici&#234;ncia, e a NVIDIA muda de novo o comando.</p></div>
+    <div class="stats"><div><strong>7</strong>destaques</div><div><strong>12</strong>no radar</div></div>
   </div>
-  <ul class="trends" aria-label="Tend&ecirc;ncias"><li>Controle de custo e contexto em agentes</li><li>Modelos looped: menos par&#226;metros, mais computa&#231;&#227;o</li><li>Skills e MCP como camada de distribui&#231;&#227;o</li><li>Agentes que escrevem e revisam o pr&#243;prio c&#243;digo</li><li>Mem&#243;ria e avalia&#231;&#227;o de agentes na pesquisa</li></ul>
+  <ul class="trends" aria-label="Tend&ecirc;ncias"><li>Custo de agentes em produ&#231;&#227;o</li><li>Modelos menores e eficientes (loops de camadas)</li><li>Governan&#231;a e privacidade de agentes</li><li>MCP como canal de skills</li><li>Avalia&#231;&#227;o al&#233;m dos testes</li></ul>
 </div></header>
 <main class="wrap">
   <section aria-labelledby="h-top"><div class="section-h"><h2 id="h-top">Principais not&iacute;cias</h2><small>o que importa hoje</small></div>
-    <div class="grid"><a class="card card--lead" href="https://venturebeat.com/infrastructure/uber-blew-through-its-ai-budget-then-dialed-back-context-and-reasoning-in-its-ai-coding-tools" target="_blank" rel="noopener noreferrer">
-  <div class="meta"><span class="tag">Pre&#231;o</span><span>VentureBeat</span><span>19/11</span></div>
-  <h3><span class="pt">A Uber estourou o or&#231;amento de IA e reduziu contexto e racioc&#237;nio nas ferramentas de c&#243;digo</span><span class="en" lang="en">Uber blew through its AI budget, then dialed back context and reasoning in its AI coding tools</span></h3>
-  <p class="sum">A Uber definiu limites por engenheiro para contexto, esfor&#231;o de racioc&#237;nio e temporizadores de cache, e testa as configura&#231;&#245;es em coortes via A/B.</p>
-  <p class="why"><span>Para produto</span>Mostra que custo por usu&#225;rio precisa ser um par&#226;metro de produto, com limites configur&#225;veis e medidos por experimento.</p>
+    <div class="grid"><a class="card card--lead" href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Pre&#231;o</span><span>VentureBeat</span><span>29/11</span></div>
+  <h3><span class="pt">Como cortar o custo de agentes de IA reservando modelos de fronteira para tarefas de julgamento</span><span class="en" lang="en">How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment</span></h3>
+  <p class="sum">A maior parte do custo de um agente em produ&#231;&#227;o vem de reler o contexto a cada etapa, n&#227;o da decis&#227;o em si. O texto prop&#245;e usar modelos de fronteira s&#243; onde h&#225; julgamento.</p>
+  <p class="why"><span>Para produto</span>Roteamento entre modelos baratos e caros &#233; uma alavanca direta de margem para produtos baseados em agentes.</p>
   <span class="go" aria-hidden="true">Ler original &#8599;</span>
-</a><a class="card" href="https://venturebeat.com/orchestration/giving-its-ai-more-to-read-made-t-mobiles-answers-worse" target="_blank" rel="noopener noreferrer">
-  <div class="meta"><span class="tag">Produto</span><span>VentureBeat</span><span>20/11</span></div>
-  <h3><span class="pt">Dar mais para a IA ler piorou as respostas da T-Mobile</span><span class="en" lang="en">Giving its AI more to read made T-Mobile&#39;s answers worse</span></h3>
-  <p class="sum">A T-Mobile passou a direcionar pedidos de clientes por uma tabela de consulta simples, depois de ver que mais contexto gerava respostas piores.</p>
-  <p class="why"><span>Para produto</span>Refor&#231;a que roteamento determin&#237;stico e contexto enxuto podem superar prompts longos em atendimento.</p>
+</a><a class="card" href="https://venturebeat.com/orchestration/claude-fable-5-2-cost-three-times-as-much-as-opus-5-5-for-nearly-the-same-results-in-a-venturebeat-bug-fixing-test" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Modelo</span><span>VentureBeat</span><span>23/11</span></div>
+  <h3><span class="pt">Claude Fable 5.2 custou tr&#234;s vezes mais que o Opus 5.5 com resultados quase iguais em teste de corre&#231;&#227;o de bugs</span><span class="en" lang="en">Claude Fable 5.2 cost three times as much as Opus 5.5 for nearly the same results in a VentureBeat bug-fixing test</span></h3>
+  <p class="sum">Em bugs plantados em uma base de c&#243;digo real, os modelos s&#243; se diferenciaram nos casos mais dif&#237;ceis, e nenhum resolveu os dois bugs encadeados.</p>
+  <p class="why"><span>Para produto</span>Refor&#231;a medir custo-benef&#237;cio por tarefa antes de escolher o modelo mais caro como padr&#227;o.</p>
   <span class="go" aria-hidden="true">Ler original &#8599;</span>
 </a><a class="card" href="https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one" target="_blank" rel="noopener noreferrer">
   <div class="meta"><span class="tag">Agentes</span><span>VentureBeat</span><span>25/11</span></div>
-  <h3><span class="pt">Servidores MCP agora podem entregar skills de agentes</span><span class="en" lang="en">MCP servers can now deliver AI agent skills, changing what companies approve when they connect one</span></h3>
-  <p class="sum">Em beta p&#250;blico, Claude e Claude Code suportam skills entregues via MCP, permitindo que fornecedores como Shopify, HubSpot e Atlassian enviem instru&#231;&#245;es de fluxo junto das ferramentas.</p>
-  <p class="why"><span>Para produto</span>Muda o que as empresas aprovam ao conectar um servidor MCP e abre um canal novo de distribui&#231;&#227;o para quem cria integra&#231;&#245;es.</p>
+  <h3><span class="pt">Servidores MCP agora podem entregar skills de agentes, mudando o que as empresas aprovam ao conectar um</span><span class="en" lang="en">MCP servers can now deliver AI agent skills, changing what companies approve when they connect one</span></h3>
+  <p class="sum">Skills over MCP est&#225; em beta p&#250;blico no Claude e no Claude Code, permitindo que servidores como Shopify, HubSpot e Atlassian enviem instru&#231;&#245;es de fluxo de trabalho junto com as ferramentas.</p>
+  <p class="why"><span>Para produto</span>Conectar um servidor MCP passa a incluir instru&#231;&#245;es de comportamento, exigindo nova revis&#227;o de seguran&#231;a e aprova&#231;&#227;o.</p>
   <span class="go" aria-hidden="true">Ler original &#8599;</span>
 </a><a class="card" href="https://venturebeat.com/technology/z-ais-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-layers-twice" target="_blank" rel="noopener noreferrer">
   <div class="meta"><span class="tag">Modelo</span><span>VentureBeat</span><span>24/11</span></div>
-  <h3><span class="pt">GLM-5.4, da Z.ai, quer igualar modelos at&#233; 4x maiores rodando 28 camadas duas vezes</span><span class="en" lang="en">Z.ai&#39;s GLM-5.4 aims to match models up to four times its size by running 28 layers twice</span></h3>
-  <p class="sum">O modelo usa um design de camadas repetidas; as alega&#231;&#245;es se apoiam sobretudo em um modelo de teste de 30B. Testadores o descrevem como lento, mas &#250;til para achar bugs e falhas de seguran&#231;a.</p>
-  <p class="why"><span>Para produto</span>Indica uma alternativa de efici&#234;ncia por par&#226;metro, com troca entre lat&#234;ncia e qualidade a avaliar.</p>
+  <h3><span class="pt">GLM-5.4 da Z.ai mira igualar modelos at&#233; quatro vezes maiores rodando 28 camadas duas vezes</span><span class="en" lang="en">Z.ai&#39;s GLM-5.4 aims to match models up to four times its size by running 28 layers twice</span></h3>
+  <p class="sum">A principal evid&#234;ncia vem de um modelo de teste de 30B; os primeiros testadores dizem que &#233; lento, mas &#250;til para achar bugs e falhas de seguran&#231;a.</p>
+  <p class="why"><span>Para produto</span>Reutilizar camadas troca lat&#234;ncia por qualidade sem aumentar par&#226;metros, uma op&#231;&#227;o para hospedagem pr&#243;pria.</p>
   <span class="go" aria-hidden="true">Ler original &#8599;</span>
 </a><a class="card" href="https://venturebeat.com/technology/thinking-machines-wows-with-inkling-2-mini-looped-transformer-model-that-runs-locally-on-laptops" target="_blank" rel="noopener noreferrer">
   <div class="meta"><span class="tag">Modelo</span><span>VentureBeat</span><span>21/11</span></div>
-  <h3><span class="pt">Thinking Machines lan&#231;a o Inkling 2 Mini, transformer looped que roda localmente em notebooks</span><span class="en" lang="en">Thinking Machines wows with Inkling 2 Mini looped transformer model that runs locally on laptops</span></h3>
-  <p class="sum">Modelo compacto que roda em notebooks e mant&#233;m capacidades ag&#234;nticas ao mudar como aloca computa&#231;&#227;o.</p>
-  <p class="why"><span>Para produto</span>Abre espa&#231;o para agentes locais, com privacidade e custo de infer&#234;ncia pr&#243;ximo de zero.</p>
+  <h3><span class="pt">Thinking Machines lan&#231;a o Inkling 2 Mini, transformer em loop que roda localmente em notebooks</span><span class="en" lang="en">Thinking Machines wows with Inkling 2 Mini looped transformer model that runs locally on laptops</span></h3>
+  <p class="sum">O modelo mant&#233;m capacidades ag&#234;nticas ao distribuir a computa&#231;&#227;o de forma diferente e roda em notebooks.</p>
+  <p class="why"><span>Para produto</span>Agentes locais reduzem custo de API e ajudam em requisitos de privacidade de dados.</p>
   <span class="go" aria-hidden="true">Ler original &#8599;</span>
-</a><a class="card" href="https://venturebeat.com/orchestration/claude-fable-5-2-cost-three-times-as-much-as-opus-5-5-for-nearly-the-same-results-in-a-venturebeat-bug-fixing-test" target="_blank" rel="noopener noreferrer">
-  <div class="meta"><span class="tag">Pre&#231;o</span><span>VentureBeat</span><span>23/11</span></div>
-  <h3><span class="pt">Claude Fable 5.2 custou 3x mais que o Opus 5.5 com resultados quase iguais em teste de corre&#231;&#227;o de bugs</span><span class="en" lang="en">Claude Fable 5.2 cost three times as much as Opus 5.5 for nearly the same results in a VentureBeat bug-fixing test</span></h3>
-  <p class="sum">O teste comparou quatro modelos em bugs plantados em uma base de c&#243;digo; a diferen&#231;a apareceu nos bugs mais dif&#237;ceis e nenhum corrigiu dois bugs que se mascaravam.</p>
-  <p class="why"><span>Para produto</span>&#218;til para decidir o modelo por tarefa: o mais caro nem sempre compensa fora dos casos dif&#237;ceis.</p>
+</a><a class="card" href="https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Seguran&#231;a</span><span>VentureBeat</span><span>30/11</span></div>
+  <h3><span class="pt">Equipes de IA precisam provar que prote&#231;&#245;es de privacidade seguem valendo quando modelos e permiss&#245;es mudam</span><span class="en" lang="en">AI teams need to prove their privacy protections still work as models and permissions change</span></h3>
+  <p class="sum">Pesquisas da VB Pulse indicam que 42% a 52% das empresas j&#225; lan&#231;aram agentes ou recursos de LLM que passaram nos testes e falharam em produ&#231;&#227;o.</p>
+  <p class="why"><span>Para produto</span>Testes de privacidade precisam rodar continuamente, a cada troca de modelo ou permiss&#227;o.</p>
   <span class="go" aria-hidden="true">Ler original &#8599;</span>
-</a><a class="card" href="https://arxiv.org/abs/2611.34147" target="_blank" rel="noopener noreferrer">
-  <div class="meta"><span class="tag">Pesquisa</span><span>arXiv</span><span>25/11</span></div>
-  <h3><span class="pt">Deixando os modelos gerenciarem o pr&#243;prio contexto: onde estamos</span><span class="en" lang="en">Letting Models Manage Their Own Context: Where We Stand</span></h3>
-  <p class="sum">Estuda o gerenciamento de contexto dirigido pelo modelo, em vez da compacta&#231;&#227;o acionada pelo harness quando a janela enche.</p>
-  <p class="why"><span>Para produto</span>Relevante para quem projeta harnesses de agentes de longa dura&#231;&#227;o e decide quem controla o contexto.</p>
+</a><a class="card" href="https://arxiv.org/abs/2611.37957" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Pesquisa</span><span>arXiv</span><span>30/11</span></div>
+  <h3><span class="pt">MultiVerse: benchmark confi&#225;vel de uso de ferramentas para delega&#231;&#227;o de tarefas reais</span><span class="en" lang="en">MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses</span></h3>
+  <p class="sum">Paper do arXiv que prop&#245;e um benchmark de uso de ferramentas para avaliar delega&#231;&#227;o de tarefas reais a agentes.</p>
+  <p class="why"><span>Para produto</span>&#218;til para quem precisa avaliar agentes com ferramentas em cen&#225;rios mais pr&#243;ximos da produ&#231;&#227;o.</p>
   <span class="go" aria-hidden="true">Ler original &#8599;</span>
 </a></div>
   </section>
   <section aria-labelledby="h-sec"><div class="section-h"><h2 id="h-sec">Radar</h2><small>leitura r&aacute;pida</small></div>
     <ul class="list"><li><a href="https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Agentes</span>VentureBeat</span>
-  <span class="ltitle"><span class="pt">Quase metade dos engenheiros diz que os agentes que escrevem o c&#243;digo tamb&#233;m o revisam</span><span class="en" lang="en">Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it</span><span class="note">S&#243; cerca de um quarto est&#225; muito confiante em entender o c&#243;digo gerado por IA.</span></span>
+  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">Quase metade dos engenheiros diz que os agentes que escrevem o c&#243;digo tamb&#233;m o revisam</span><span class="en" lang="en">Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it</span><span class="note">S&#243; 26% se dizem muito confiantes em entender c&#243;digo gerado por IA.</span></span>
   <span class="ldate">24/11 &#8599;</span>
 </a></li><li><a href="https://venturebeat.com/orchestration/after-token-leaderboards-and-spending-caps-snowflake-has-a-third-idea-keep-the-cap-then-learn-from-whoever-breaks-it" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Empresa</span>VentureBeat</span>
-  <span class="ltitle"><span class="pt">Snowflake mant&#233;m o teto de gastos e aprende com quem o ultrapassa</span><span class="en" lang="en">After token leaderboards and spending caps, Snowflake has a third idea: Keep the cap, then learn from whoever breaks it</span></span>
+  <span class="lmeta"><span class="tag tag--sm">Mercado</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">Snowflake: manter o limite de gasto com IA e aprender com quem o ultrapassa</span><span class="en" lang="en">After token leaderboards and spending caps, Snowflake has a third idea: Keep the cap, then learn from whoever breaks it</span></span>
   <span class="ldate">24/11 &#8599;</span>
 </a></li><li><a href="https://venturebeat.com/technology/nvidia-brings-back-jensen-huang-as-ceo-just-six-days-after-ruling-out-his-return" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Mercado</span>VentureBeat</span>
-  <span class="ltitle"><span class="pt">NVIDIA reconduz Jensen Huang ao cargo de CEO seis dias ap&#243;s descartar sua volta</span><span class="en" lang="en">NVIDIA brings back Jensen Huang as CEO just six days after ruling out his return</span></span>
+  <span class="lmeta"><span class="tag tag--sm">Empresa</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">NVIDIA traz Jensen Huang de volta como CEO seis dias depois de descartar o retorno</span><span class="en" lang="en">NVIDIA brings back Jensen Huang as CEO just six days after ruling out his return</span></span>
   <span class="ldate">23/11 &#8599;</span>
 </a></li><li><a href="https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Tend&#234;ncia</span>VentureBeat</span>
-  <span class="ltitle"><span class="pt">A IA est&#225; comprimindo s&#233;culos de pesquisa em dias — a Singularidade chegou?</span><span class="en" lang="en">AI is collapsing centuries of math and science research into days — is The Singularity upon us?</span><span class="note">O autor conclui que humanos ainda dirigem o trabalho.</span></span>
+  <span class="lmeta"><span class="tag tag--sm">Mercado</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">A IA est&#225; comprimindo s&#233;culos de pesquisa em matem&#225;tica e ci&#234;ncia em dias — a Singularidade chegou?</span><span class="en" lang="en">AI is collapsing centuries of math and science research into days — is The Singularity upon us?</span></span>
   <span class="ldate">27/11 &#8599;</span>
 </a></li><li><a href="https://venturebeat.com/orchestration/your-ml-model-passed-every-test-heres-what-those-tests-might-have-missed" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Avalia&#231;&#227;o</span>VentureBeat</span>
+  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>VentureBeat</span>
   <span class="ltitle"><span class="pt">Seu modelo de ML passou em todos os testes. O que eles podem ter deixado passar</span><span class="en" lang="en">Your ML model passed every test. Here&#39;s what those tests might have missed</span></span>
   <span class="ldate">22/11 &#8599;</span>
 </a></li><li><a href="https://venturebeat.com/orchestration/even-the-fastest-ai-clusters-can-be-held-back-by-their-release-pipelines" target="_blank" rel="noopener noreferrer">
   <span class="lmeta"><span class="tag tag--sm">Infra</span>VentureBeat</span>
-  <span class="ltitle"><span class="pt">At&#233; os clusters de IA mais r&#225;pidos podem ser travados por seus pipelines de release</span><span class="en" lang="en">Even the fastest AI clusters can be held back by their release pipelines</span></span>
+  <span class="ltitle"><span class="pt">At&#233; os clusters de IA mais r&#225;pidos podem ser limitados por seus pipelines de release</span><span class="en" lang="en">Even the fastest AI clusters can be held back by their release pipelines</span></span>
   <span class="ldate">21/11 &#8599;</span>
-</a></li><li><a href="https://arxiv.org/abs/2611.34762" target="_blank" rel="noopener noreferrer">
+</a></li><li><a href="https://arxiv.org/abs/2611.37952" target="_blank" rel="noopener noreferrer">
   <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
-  <span class="ltitle"><span class="pt">TASK Memory: mem&#243;ria al&#233;m do texto com steering de ativa&#231;&#245;es contra alucina&#231;&#227;o de mem&#243;ria</span><span class="en" lang="en">TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination</span></span>
-  <span class="ldate">25/11 &#8599;</span>
-</a></li><li><a href="https://arxiv.org/abs/2611.34327" target="_blank" rel="noopener noreferrer">
+  <span class="ltitle"><span class="pt">Reindexa&#231;&#227;o nativa de posi&#231;&#227;o para aten&#231;&#227;o esparsa</span><span class="en" lang="en">Native Position Reindexing for Sparse Attention</span></span>
+  <span class="ldate">30/11 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2611.37828" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Destila&#231;&#227;o guiada por explica&#231;&#245;es para LLM-ju&#237;zes alinhados a humanos</span><span class="en" lang="en">Explanation-Guided Distillation for Human-Aligned LLM-Judges</span></span>
+  <span class="ldate">30/11 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2611.37439" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Infra</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Decodifica&#231;&#227;o especulativa paralelo-paralela</span><span class="en" lang="en">Parallel-Parallel Speculative Decoding</span></span>
+  <span class="ldate">30/11 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2611.37624" target="_blank" rel="noopener noreferrer">
   <span class="lmeta"><span class="tag tag--sm">Agentes</span>arXiv</span>
-  <span class="ltitle"><span class="pt">MeterRouter: roteamento din&#226;mico com or&#231;amento para sistemas multiagente</span><span class="en" lang="en">MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems</span></span>
-  <span class="ldate">25/11 &#8599;</span>
-</a></li><li><a href="https://arxiv.org/abs/2611.34215" target="_blank" rel="noopener noreferrer">
+  <span class="ltitle"><span class="pt">Atribui&#231;&#227;o de cr&#233;dito em RL ag&#234;ntico de longo horizonte (ProCAP)</span><span class="en" lang="en">ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning</span></span>
+  <span class="ldate">30/11 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2611.37601" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Agentes</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Mem&#243;ria situada para decis&#245;es futuras de agentes: pap&#233;is, valor e feedback</span><span class="en" lang="en">Situated Memory for Future Agent Decisions: Roles, Value, and Feedback</span></span>
+  <span class="ldate">30/11 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2611.37511" target="_blank" rel="noopener noreferrer">
   <span class="lmeta"><span class="tag tag--sm">Seguran&#231;a</span>arXiv</span>
-  <span class="ltitle"><span class="pt">PROVE: reduzindo conluio de LLMs em longos horizontes com aprendizado por refor&#231;o</span><span class="en" lang="en">PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence</span></span>
-  <span class="ldate">25/11 &#8599;</span>
-</a></li><li><a href="https://arxiv.org/abs/2611.33879" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Seguran&#231;a</span>arXiv</span>
-  <span class="ltitle"><span class="pt">FORK: habilidades de divulga&#231;&#227;o segura contra atacantes que leem cada recusa</span><span class="en" lang="en">FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal</span></span>
-  <span class="ldate">25/11 &#8599;</span>
-</a></li><li><a href="https://arxiv.org/abs/2611.33943" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Avalia&#231;&#227;o</span>arXiv</span>
-  <span class="ltitle"><span class="pt">O que o ganho de skills realmente mede? Auditoria do SkillsBench</span><span class="en" lang="en">What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench</span></span>
-  <span class="ldate">25/11 &#8599;</span>
-</a></li><li><a href="https://arxiv.org/abs/2611.34466" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
-  <span class="ltitle"><span class="pt">EgoUseBench: benchmark de agentes de uso de computador em contextos em primeira pessoa</span><span class="en" lang="en">EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts</span></span>
-  <span class="ldate">25/11 &#8599;</span>
-</a></li><li><a href="https://arxiv.org/abs/2611.34624" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
-  <span class="ltitle"><span class="pt">HoMe: otimiza&#231;&#227;o do harness de sistemas de mem&#243;ria para assistentes de IA</span><span class="en" lang="en">HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants</span></span>
-  <span class="ldate">25/11 &#8599;</span>
-</a></li><li><a href="https://arxiv.org/abs/2611.34635" target="_blank" rel="noopener noreferrer">
-  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
-  <span class="ltitle"><span class="pt">ZeroHero: treinando pequenos agentes de linguagem do zero</span><span class="en" lang="en">ZeroHero: Training Small Language Agents from Scratch</span></span>
-  <span class="ldate">25/11 &#8599;</span>
+  <span class="ltitle"><span class="pt">Penalidades de seguran&#231;a podem selecionar comportamento indevido escondido</span><span class="en" lang="en">Fixed or just hidden? How AI safety penalties can select for concealed misbehavior</span></span>
+  <span class="ldate">30/11 &#8599;</span>
 </a></li></ul>
   </section>
 </main>
 <footer><div class="wrap cols">
-  <div><strong>Gerado em</strong> 29/11/2026 08:08<br>Tradu&ccedil;&otilde;es e resumos gerados por IA &middot; clique em qualquer item para abrir a fonte original.</div>
-  <div><strong>Fontes utilizadas</strong><ul><li><span class="dot dot--ok"></span><a href="https://arxiv.org/list/cs.AI/recent" target="_blank" rel="noopener noreferrer">arXiv cs.AI</a> <span class="muted">(ok &middot; listagem de 26/11/2026)</span></li><li><span class="dot dot--fallback"></span><a href="https://venturebeat.com/category/ai/" target="_blank" rel="noopener noreferrer">VentureBeat AI</a> <span class="muted">(fallback &middot; via WebFetch (RSS s&#243; trouxe itens antigos/patrocinados))</span></li></ul></div>
+  <div><strong>Gerado em</strong> 30/11/2026 07:35<br>Tradu&ccedil;&otilde;es e resumos gerados por IA &middot; clique em qualquer item para abrir a fonte original.</div>
+  <div><strong>Fontes utilizadas</strong><ul><li><span class="dot dot--ok"></span><a href="https://arxiv.org/list/cs.AI/recent" target="_blank" rel="noopener noreferrer">arXiv cs.AI</a> <span class="muted">(ok &middot; resumos indispon&#237;veis (timeout), apenas t&#237;tulos)</span></li><li><span class="dot dot--fallback"></span><a href="https://venturebeat.com/category/ai/" target="_blank" rel="noopener noreferrer">VentureBeat AI</a> <span class="muted">(fallback &middot; via WebFetch (RSS trazia s&#243; itens antigos/patrocinados))</span></li></ul></div>
 </div></footer>
 <script>(function(){var b=document.querySelector('.toggle');if(!b)return;b.addEventListener('click',function(){var on=document.body.classList.toggle('show-en');b.setAttribute('aria-pressed',on);b.innerHTML=on?'Ver em portugu&ecirc;s':'Ver original (EN)';});})();</script></body>
 </html>
