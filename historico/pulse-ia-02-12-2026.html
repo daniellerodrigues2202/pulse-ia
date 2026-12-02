@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse IA &middot; 02-12-2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#fffdf7;--ink:#2b2d42;--plum:#6d597a;--sun:#f2cc8f;--ink-2:#55576b;--line:#ece6d6;--card:#ffffff;--sun-soft:#fbf0dc;--plum-soft:#efeaf2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.lede>div,.list a>span,.card{min-width:0}
+h1,h2,h3{text-wrap:balance}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.meta,.eyebrow,.lmeta,.ldate,footer,.toggle,.why span,.go,.mode,.section-h small{font-family:"Space Grotesk",system-ui,sans-serif}
+header{padding:48px 0 32px;border-bottom:1px solid var(--line)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--plum);font-weight:600}
+.toggle{border:1px solid var(--plum);background:transparent;color:var(--plum);border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
+.toggle:hover,.toggle[aria-pressed=true]{background:var(--plum);color:#fff}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em}
+h1 em{font-style:italic;font-weight:400;color:var(--plum)}
+.date{font-family:"Fraunces",Georgia,serif;font-size:clamp(18px,2.4vw,24px);color:var(--ink-2);margin-top:10px}
+.date b{font-weight:500;color:var(--ink)}
+.lede{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:32px;margin-top:28px;align-items:start}
+.lede h2{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:clamp(20px,2.6vw,28px);line-height:1.25;margin-bottom:10px}
+.lede p{color:var(--ink-2);max-width:68ch}
+.stats{border-left:3px solid var(--sun);padding-left:16px;font-family:"Space Grotesk",sans-serif;font-size:13px;color:var(--ink-2)}
+.stats strong{display:block;font-family:"Fraunces",serif;font-size:34px;color:var(--ink);font-weight:500;line-height:1.1}
+.stats div+div{margin-top:12px}
+.mode{margin-top:16px;display:inline-block;background:var(--plum-soft);color:var(--plum);border-radius:6px;padding:4px 10px;font-size:13px}
+.trends{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.trends li{background:var(--sun-soft);border:1px solid var(--sun);border-radius:999px;padding:4px 12px;font-size:14px}
+section{padding:40px 0}
+.section-h{display:flex;align-items:baseline;gap:12px;margin-bottom:20px}
+.section-h h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(24px,3vw,32px)}
+.section-h small{color:var(--plum);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px -16px rgba(43,45,66,.35);border-color:var(--plum)}
+.card:focus-visible,.list a:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.card--lead{grid-column:span 2;grid-row:span 2;background:linear-gradient(160deg,#fff 55%,var(--sun-soft))}
+.card h3{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:21px;line-height:1.25}
+.card--lead h3{font-size:clamp(24px,3vw,34px)}
+.sum{color:var(--ink-2);font-size:15px}
+.card--lead .sum{font-size:17px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:12px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.05em}
+.tag{background:var(--plum);color:#fff;border-radius:4px;padding:2px 8px;font-weight:600;letter-spacing:.04em}
+.tag--sm{font-size:10px;padding:1px 6px;margin-right:8px}
+.why{margin-top:auto;background:var(--sun-soft);border-radius:8px;padding:10px 12px;font-size:14px}
+.why span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--plum);font-weight:600;margin-bottom:2px}
+.go{font-size:13px;color:var(--plum);font-weight:600}
+.list{list-style:none;border-top:1px solid var(--line)}
+.list a{display:grid;grid-template-columns:190px minmax(0,1fr) 120px;gap:16px;align-items:baseline;padding:14px 4px;border-bottom:1px solid var(--line)}
+.list a:hover{background:var(--plum-soft)}
+.lmeta{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2)}
+.ltitle{font-size:16px}
+.ltitle .note{display:block;color:var(--ink-2);font-size:14px;margin-top:2px}
+.ldate{font-size:12px;color:var(--ink-2);text-align:right}
+.en{display:none}
+body.show-en .en{display:inline}
+body.show-en p.en{display:block;font-style:italic}
+body.show-en .pt{display:none}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;font-size:13px;color:var(--ink-2)}
+footer .cols{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer ul{list-style:none}
+footer li{margin:4px 0}
+footer a{text-decoration:underline;text-decoration-color:var(--sun);text-underline-offset:3px}
+.muted{color:#8a8b99}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;background:#bbb;vertical-align:middle}
+.dot--ok{background:#5a9e6f}.dot--fallback{background:var(--sun)}.dot--falhou{background:#c0504d}
+@page{size:A4;margin:12mm}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.toggle{display:none}.card,.list li{break-inside:avoid}header{padding-top:8px}section{padding:24px 0}.card:hover{transform:none;box-shadow:none}}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card--lead{grid-column:span 2;grid-row:auto}.lede{grid-template-columns:1fr}.stats{display:flex;gap:24px;border-left:0;border-top:3px solid var(--sun);padding:12px 0 0}.stats div+div{margin-top:0}}
+@media (max-width:600px){header{padding-top:28px}.grid{grid-template-columns:1fr}.card--lead{grid-column:auto}.list a{grid-template-columns:1fr;gap:4px}.ldate{text-align:left}}</style></head>
+<body>
+<header><div class="wrap">
+  <div class="bar"><span class="eyebrow">Pulse IA &middot; boletim de intelig&ecirc;ncia artificial</span><button class="toggle" type="button" aria-pressed="false">Ver original (EN)</button></div>
+  <h1>Pulse <em>IA</em></h1>
+  <p class="date">quarta-feira, <b>2 de dezembro de 2026</b></p>
+  
+  <div class="lede">
+    <div><h2>Amazon lan&#231;a o modelo open-weights Ergo a 2.200 tokens/s, e o custo de rodar agentes vira o tema central</h2><p>A semana mistura lan&#231;amentos de modelos (Ergo da Amazon, GLM-5.4 da Z.ai) com preocupa&#231;&#245;es pr&#225;ticas de quem coloca agentes em produ&#231;&#227;o: custo de contexto, privacidade e revis&#227;o de c&#243;digo por IA. No arXiv, avalia&#231;&#227;o e confiabilidade de agentes dominam a listagem.</p></div>
+    <div class="stats"><div><strong>7</strong>destaques</div><div><strong>12</strong>no radar</div></div>
+  </div>
+  <ul class="trends" aria-label="Tend&ecirc;ncias"><li>Modelos open-weights mais r&#225;pidos</li><li>Custo de agentes em foco</li><li>Skills via MCP</li><li>Avalia&#231;&#227;o e benchmarks de agentes</li><li>Hybrid cloud para IA</li></ul>
+</div></header>
+<main class="wrap">
+  <section aria-labelledby="h-top"><div class="section-h"><h2 id="h-top">Principais not&iacute;cias</h2><small>o que importa hoje</small></div>
+    <div class="grid"><a class="card card--lead" href="https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Modelo</span><span>VentureBeat</span><span>01/12</span></div>
+  <h3><span class="pt">Amazon lan&#231;a o modelo open-weights Ergo, com at&#233; 2.200 tokens por segundo nos chips Trainium</span><span class="en" lang="en">Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips</span></h3>
+  <p class="sum">O Ergo, modelo de pesos abertos da Amazon, chega a 2.200 tokens por segundo no Trainium. A mat&#233;ria ressalta que modelos fechados de fronteira ainda levam vantagem em racioc&#237;nio de uma s&#243; tentativa.</p>
+  <p class="why"><span>Para produto</span>Mais uma op&#231;&#227;o aberta e muito r&#225;pida para tarefas de alto volume e baixa lat&#234;ncia, com custo potencialmente menor.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Pre&#231;o</span><span>VentureBeat</span><span>29/11</span></div>
+  <h3><span class="pt">Como reduzir o custo de agentes de IA reservando modelos de fronteira para tarefas que exigem julgamento</span><span class="en" lang="en">How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment</span></h3>
+  <p class="sum">Boa parte do custo dos agentes vem de reler o contexto a cada passo do la&#231;o, n&#227;o da tomada de decis&#227;o. O artigo sugere usar modelos de fronteira s&#243; nas etapas que pedem julgamento.</p>
+  <p class="why"><span>Para produto</span>Roteamento entre modelos &#233; uma alavanca direta para baixar a conta de agentes em produ&#231;&#227;o.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Agentes</span><span>VentureBeat</span><span>25/11</span></div>
+  <h3><span class="pt">Servidores MCP agora podem entregar skills de agentes, mudando o que empresas aprovam ao conectar um</span><span class="en" lang="en">MCP servers can now deliver AI agent skills, changing what companies approve when they connect one</span></h3>
+  <p class="sum">Skills sobre MCP est&#225; em beta p&#250;blico no Claude e no Claude Code, permitindo que servidores de empresas como Shopify, HubSpot e Atlassian entreguem instru&#231;&#245;es de fluxo junto com suas ferramentas.</p>
+  <p class="why"><span>Para produto</span>Muda o modelo de integra&#231;&#227;o e de seguran&#231;a: aprovar um servidor MCP passa a incluir instru&#231;&#245;es, n&#227;o s&#243; ferramentas.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://venturebeat.com/orchestration/claude-fable-5-2-cost-three-times-as-much-as-opus-5-5-for-nearly-the-same-results-in-a-venturebeat-bug-fixing-test" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Modelo</span><span>VentureBeat</span><span>23/11</span></div>
+  <h3><span class="pt">Claude Fable 5.2 custou o triplo do Opus 5.5 com resultados quase iguais em teste de corre&#231;&#227;o de bugs do VentureBeat</span><span class="en" lang="en">Claude Fable 5.2 cost three times as much as Opus 5.5 for nearly the same results in a VentureBeat bug-fixing test</span></h3>
+  <p class="sum">Quatro modelos corrigiram bugs plantados em uma base de c&#243;digo. S&#243; se separaram nos bugs mais dif&#237;ceis, e nenhum resolveu dois bugs que se escondiam mutuamente.</p>
+  <p class="why"><span>Para produto</span>Refor&#231;a testar custo-benef&#237;cio no seu pr&#243;prio caso antes de escolher o modelo mais caro.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Seguran&#231;a</span><span>VentureBeat</span><span>24/11</span></div>
+  <h3><span class="pt">Quase metade dos engenheiros diz que os agentes que escrevem o c&#243;digo tamb&#233;m o revisam</span><span class="en" lang="en">Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it</span></h3>
+  <p class="sum">Pesquisa mostra que quase metade dos respondentes usa agentes para revisar c&#243;digo escrito por agentes. S&#243; 26% est&#227;o muito confiantes de entender c&#243;digo gerado por IA t&#227;o bem quanto o humano.</p>
+  <p class="why"><span>Para produto</span>Alerta para riscos de revis&#227;o circular e para a necessidade de checagens independentes no pipeline.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://venturebeat.com/technology/z-ais-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-layers-twice" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Modelo</span><span>VentureBeat</span><span>24/11</span></div>
+  <h3><span class="pt">Z.ai: o GLM-5.4 busca igualar modelos at&#233; 4 vezes maiores rodando 28 camadas duas vezes</span><span class="en" lang="en">Z.ai&#39;s GLM-5.4 aims to match models up to four times its size by running 28 layers twice</span></h3>
+  <p class="sum">A Z.ai afirma que o design de camadas em loop permite ao GLM-5.4 competir com modelos quatro vezes maiores. A evid&#234;ncia principal &#233; um modelo de teste de 30B; testadores o acharam lento, mas &#250;til para achar bugs e falhas de seguran&#231;a.</p>
+  <p class="why"><span>Para produto</span>Mostra uma rota para ganhar qualidade sem aumentar par&#226;metros, ao custo de lat&#234;ncia.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://arxiv.org/abs/2612.02313" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Pesquisa</span><span>arXiv</span><span>02/12</span></div>
+  <h3><span class="pt">Quando o feedback ajuda? Avaliando feedback para refinamento iterativo em agentes de c&#243;digo</span><span class="en" lang="en">When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents</span></h3>
+  <p class="sum">Paper que avalia que tipos de feedback realmente melhoram o refinamento iterativo em agentes de programa&#231;&#227;o.</p>
+  <p class="why"><span>Para produto</span>&#218;til para desenhar la&#231;os de corre&#231;&#227;o em agentes de c&#243;digo sem desperdi&#231;ar chamadas.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a></div>
+  </section>
+  <section aria-labelledby="h-sec"><div class="section-h"><h2 id="h-sec">Radar</h2><small>leitura r&aacute;pida</small></div>
+    <ul class="list"><li><a href="https://venturebeat.com/infrastructure/companies-are-paying-for-ai-compute-they-dont-use-their-next-capacity-renewal-could-change-where-ai-runs" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Infra</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">Empresas pagam por computa&#231;&#227;o de IA que n&#227;o usam; pr&#243;xima renova&#231;&#227;o de capacidade pode mudar onde a IA roda</span><span class="en" lang="en">Companies are paying for AI compute they don&#39;t use. Their next capacity renewal could change where AI runs</span><span class="note">Cita TPUs do Google on-premises e plano da Amazon de oferecer Trainium fora da AWS no fim de 2027.</span></span>
+  <span class="ldate">01/12 &#8599;</span>
+</a></li><li><a href="https://venturebeat.com/infrastructure/ai-agents-make-the-strongest-case-yet-for-hybrid-cloud" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Infra</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">Agentes de IA fazem o caso mais forte at&#233; agora para a nuvem h&#237;brida</span><span class="en" lang="en">AI agents make the strongest case yet for hybrid cloud</span></span>
+  <span class="ldate">01/12 &#8599;</span>
+</a></li><li><a href="https://venturebeat.com/infrastructure/ai-agents-can-now-personalize-your-brands-website-for-every-customer-while-they-browse-with-netomis-adx-studio" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Produto</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">Netomi ADX Studio: agentes personalizam o site da marca para cada cliente enquanto navega</span><span class="en" lang="en">AI agents can now personalize your brand&#39;s website for every customer while they browse with Netomi&#39;s ADX Studio</span><span class="note">Usa modelos da OpenAI; resultados em produ&#231;&#227;o ainda n&#227;o dispon&#237;veis.</span></span>
+  <span class="ldate">01/12 &#8599;</span>
+</a></li><li><a href="https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Seguran&#231;a</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">Como detectar viola&#231;&#245;es de privacidade de IA em pipelines de dados e agentes antes do lan&#231;amento</span><span class="en" lang="en">How to catch AI privacy violations in data pipelines and agent workflows before release</span><span class="note">Pesquisas VB Pulse: 42% a 52% das empresas j&#225; lan&#231;aram recurso de agente/LLM que falhou em produ&#231;&#227;o.</span></span>
+  <span class="ldate">30/11 &#8599;</span>
+</a></li><li><a href="https://venturebeat.com/orchestration/after-token-leaderboards-and-spending-caps-snowflake-has-a-third-idea-keep-the-cap-then-learn-from-whoever-breaks-it" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Empresa</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">Snowflake: manter o teto de gastos com tokens e aprender com quem o ultrapassa</span><span class="en" lang="en">After token leaderboards and spending caps, Snowflake has a third idea: Keep the cap, then learn from whoever breaks it</span></span>
+  <span class="ldate">24/11 &#8599;</span>
+</a></li><li><a href="https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Mercado</span>VentureBeat</span>
+  <span class="ltitle"><span class="pt">IA est&#225; comprimindo s&#233;culos de pesquisa em dias — a Singularidade chegou?</span><span class="en" lang="en">AI is collapsing centuries of math and science research into days — is The Singularity upon us?</span></span>
+  <span class="ldate">27/11 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.02442" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Agentes</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Freehand: a li&#231;&#227;o amarga chega aos arneses de agentes</span><span class="en" lang="en">Freehand: The Bitter Lesson Comes to Agent Harnesses</span></span>
+  <span class="ldate">02/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.02456" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Avaliando a aquisi&#231;&#227;o de evid&#234;ncias multimodais em agentes de busca</span><span class="en" lang="en">Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents</span></span>
+  <span class="ldate">02/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.02437" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Avaliando tomada de decis&#227;o aberta com LLM como ambiente</span><span class="en" lang="en">Evaluating Open-Ended Decision-Making with LLM-as-Environment</span></span>
+  <span class="ldate">02/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.02027" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Infra</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Otimiza&#231;&#227;o de custo de trajet&#243;ria para roteamento de LLMs em m&#250;ltiplos est&#225;gios</span><span class="en" lang="en">Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees</span></span>
+  <span class="ldate">02/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.02296" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Seguran&#231;a</span>arXiv</span>
+  <span class="ltitle"><span class="pt">SwayBench: benchmark de bajula&#231;&#227;o (sycophancy) em conversas de v&#225;rios turnos</span><span class="en" lang="en">SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations</span></span>
+  <span class="ldate">02/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.01881" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Agentes</span>arXiv</span>
+  <span class="ltitle"><span class="pt">EnterpriseSim: ambiente transacional e benchmark para confiabilidade de agentes de IA</span><span class="en" lang="en">EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability</span></span>
+  <span class="ldate">01/12 &#8599;</span>
+</a></li></ul>
+  </section>
+</main>
+<footer><div class="wrap cols">
+  <div><strong>Gerado em</strong> 02/12/2026 08:10<br>Tradu&ccedil;&otilde;es e resumos gerados por IA &middot; clique em qualquer item para abrir a fonte original.</div>
+  <div><strong>Fontes utilizadas</strong><ul><li><span class="dot dot--ok"></span><a href="https://arxiv.org/list/cs.AI/recent" target="_blank" rel="noopener noreferrer">arXiv cs.AI</a> <span class="muted">(ok &middot; sem resumos (abstracts bloqueados, 403))</span></li><li><span class="dot dot--fallback"></span><a href="https://venturebeat.com/category/ai/" target="_blank" rel="noopener noreferrer">VentureBeat AI</a> <span class="muted">(fallback &middot; via WebFetch (RSS trouxe s&#243; itens antigos/patrocinados))</span></li></ul></div>
+</div></footer>
+<script>(function(){var b=document.querySelector('.toggle');if(!b)return;b.addEventListener('click',function(){var on=document.body.classList.toggle('show-en');b.setAttribute('aria-pressed',on);b.innerHTML=on?'Ver em portugu&ecirc;s':'Ver original (EN)';});})();</script></body>
+</html>
