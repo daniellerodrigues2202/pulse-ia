@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse IA &middot; 07-12-2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#fffdf7;--ink:#2b2d42;--plum:#6d597a;--sun:#f2cc8f;--ink-2:#55576b;--line:#ece6d6;--card:#ffffff;--sun-soft:#fbf0dc;--plum-soft:#efeaf2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.lede>div,.list a>span,.card{min-width:0}
+h1,h2,h3{text-wrap:balance}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.meta,.eyebrow,.lmeta,.ldate,footer,.toggle,.why span,.go,.mode,.section-h small{font-family:"Space Grotesk",system-ui,sans-serif}
+header{padding:48px 0 32px;border-bottom:1px solid var(--line)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--plum);font-weight:600}
+.toggle{border:1px solid var(--plum);background:transparent;color:var(--plum);border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
+.toggle:hover,.toggle[aria-pressed=true]{background:var(--plum);color:#fff}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em}
+h1 em{font-style:italic;font-weight:400;color:var(--plum)}
+.date{font-family:"Fraunces",Georgia,serif;font-size:clamp(18px,2.4vw,24px);color:var(--ink-2);margin-top:10px}
+.date b{font-weight:500;color:var(--ink)}
+.lede{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:32px;margin-top:28px;align-items:start}
+.lede h2{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:clamp(20px,2.6vw,28px);line-height:1.25;margin-bottom:10px}
+.lede p{color:var(--ink-2);max-width:68ch}
+.stats{border-left:3px solid var(--sun);padding-left:16px;font-family:"Space Grotesk",sans-serif;font-size:13px;color:var(--ink-2)}
+.stats strong{display:block;font-family:"Fraunces",serif;font-size:34px;color:var(--ink);font-weight:500;line-height:1.1}
+.stats div+div{margin-top:12px}
+.mode{margin-top:16px;display:inline-block;background:var(--plum-soft);color:var(--plum);border-radius:6px;padding:4px 10px;font-size:13px}
+.trends{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.trends li{background:var(--sun-soft);border:1px solid var(--sun);border-radius:999px;padding:4px 12px;font-size:14px}
+section{padding:40px 0}
+.section-h{display:flex;align-items:baseline;gap:12px;margin-bottom:20px}
+.section-h h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(24px,3vw,32px)}
+.section-h small{color:var(--plum);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px -16px rgba(43,45,66,.35);border-color:var(--plum)}
+.card:focus-visible,.list a:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.card--lead{grid-column:span 2;grid-row:span 2;background:linear-gradient(160deg,#fff 55%,var(--sun-soft))}
+.card h3{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:21px;line-height:1.25}
+.card--lead h3{font-size:clamp(24px,3vw,34px)}
+.sum{color:var(--ink-2);font-size:15px}
+.card--lead .sum{font-size:17px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:12px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.05em}
+.tag{background:var(--plum);color:#fff;border-radius:4px;padding:2px 8px;font-weight:600;letter-spacing:.04em}
+.tag--sm{font-size:10px;padding:1px 6px;margin-right:8px}
+.why{margin-top:auto;background:var(--sun-soft);border-radius:8px;padding:10px 12px;font-size:14px}
+.why span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--plum);font-weight:600;margin-bottom:2px}
+.go{font-size:13px;color:var(--plum);font-weight:600}
+.list{list-style:none;border-top:1px solid var(--line)}
+.list a{display:grid;grid-template-columns:190px minmax(0,1fr) 120px;gap:16px;align-items:baseline;padding:14px 4px;border-bottom:1px solid var(--line)}
+.list a:hover{background:var(--plum-soft)}
+.lmeta{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2)}
+.ltitle{font-size:16px}
+.ltitle .note{display:block;color:var(--ink-2);font-size:14px;margin-top:2px}
+.ldate{font-size:12px;color:var(--ink-2);text-align:right}
+.en{display:none}
+body.show-en .en{display:inline}
+body.show-en p.en{display:block;font-style:italic}
+body.show-en .pt{display:none}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;font-size:13px;color:var(--ink-2)}
+footer .cols{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer ul{list-style:none}
+footer li{margin:4px 0}
+footer a{text-decoration:underline;text-decoration-color:var(--sun);text-underline-offset:3px}
+.muted{color:#8a8b99}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;background:#bbb;vertical-align:middle}
+.dot--ok{background:#5a9e6f}.dot--fallback{background:var(--sun)}.dot--falhou{background:#c0504d}
+@page{size:A4;margin:12mm}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.toggle{display:none}.card,.list li{break-inside:avoid}header{padding-top:8px}section{padding:24px 0}.card:hover{transform:none;box-shadow:none}}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card--lead{grid-column:span 2;grid-row:auto}.lede{grid-template-columns:1fr}.stats{display:flex;gap:24px;border-left:0;border-top:3px solid var(--sun);padding:12px 0 0}.stats div+div{margin-top:0}}
+@media (max-width:600px){header{padding-top:28px}.grid{grid-template-columns:1fr}.card--lead{grid-column:auto}.list a{grid-template-columns:1fr;gap:4px}.ldate{text-align:left}}</style></head>
+<body>
+<header><div class="wrap">
+  <div class="bar"><span class="eyebrow">Pulse IA &middot; boletim de intelig&ecirc;ncia artificial</span><button class="toggle" type="button" aria-pressed="false">Ver original (EN)</button></div>
+  <h1>Pulse <em>IA</em></h1>
+  <p class="date">segunda-feira, <b>7 de dezembro de 2026</b></p>
+  
+  <div class="lede">
+    <div><h2>Agentes ganham governan&#231;a, roteamento de custo e novos testes de seguran&#231;a — s&#243; arXiv hoje</h2><p>A listagem do arXiv cs.AI de hoje gira em torno de agentes: como govern&#225;-los, repar&#225;-los, avali&#225;-los com seguran&#231;a e rod&#225;-los com or&#231;amento controlado. O VentureBeat n&#227;o trouxe not&#237;cias frescas (o feed s&#243; tinha itens antigos ou patrocinados), ent&#227;o o painel de hoje cobre apenas pesquisa.</p></div>
+    <div class="stats"><div><strong>5</strong>destaques</div><div><strong>12</strong>no radar</div></div>
+  </div>
+  <ul class="trends" aria-label="Tend&ecirc;ncias"><li>Agentes com or&#231;amento e custo controlados</li><li>Seguran&#231;a e avalia&#231;&#227;o de agentes de uso de computador/celular</li><li>Roteamento de modelos por custo</li><li>Persist&#234;ncia de backdoors e jailbreaks</li><li>Agentes que se autocorrigem</li></ul>
+</div></header>
+<main class="wrap">
+  <section aria-labelledby="h-top"><div class="section-h"><h2 id="h-top">Principais not&iacute;cias</h2><small>o que importa hoje</small></div>
+    <div class="grid"><a class="card card--lead" href="https://arxiv.org/abs/2612.07926" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Agentes</span><span>arXiv</span><span>04/12</span></div>
+  <h3><span class="pt">UnderPar: agente com or&#231;amento limitado para otimizar provas em Lean</span><span class="en" lang="en">UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization</span></h3>
+  <p class="sum">Harness com tr&#234;s agentes (Claude Opus 5.5) sob US$ 3 por problema. Conversas em delta reduziram o custo de entrada em cerca de 10%, e a busca por regras sem modelo j&#225; elevou a nota m&#233;dia antes da primeira chamada ao LLM.</p>
+  <p class="why"><span>Para produto</span>Mostra t&#233;cnicas concretas de cache e pr&#233;-busca determin&#237;stica para cortar custo de agentes em produ&#231;&#227;o.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://arxiv.org/abs/2612.07500" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Infra</span><span>arXiv</span><span>04/12</span></div>
+  <h3><span class="pt">Tr&#234;s tipos de roteamento de LLM sens&#237;vel a custo</span><span class="en" lang="en">Three Types of Cost-Aware LLM Routing</span></h3>
+  <p class="sum">Organiza o roteamento din&#226;mico de modelos, que explora a diferen&#231;a de capacidade e custo entre LLMs sem alterar par&#226;metros.</p>
+  <p class="why"><span>Para produto</span>&#218;til para quem precisa reduzir a conta de infer&#234;ncia escolhendo o modelo certo por requisi&#231;&#227;o.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://arxiv.org/abs/2612.07271" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Seguran&#231;a</span><span>arXiv</span><span>04/12</span></div>
+  <h3><span class="pt">MobileWorld-Safety: benchmark de seguran&#231;a para agentes de celular</span><span class="en" lang="en">MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents</span></h3>
+  <p class="sum">Agentes que operam smartphones acessam dados pessoais, pagamentos e configura&#231;&#245;es; o benchmark avalia seguran&#231;a e conformidade, lacuna das avalia&#231;&#245;es atuais.</p>
+  <p class="why"><span>Para produto</span>D&#225; uma base de testes para lan&#231;ar assistentes de uso de dispositivo com menos risco.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://arxiv.org/abs/2612.07908" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Agentes</span><span>arXiv</span><span>04/12</span></div>
+  <h3><span class="pt">Agentes de IA podem se autogovernar</span><span class="en" lang="en">AI Agents Can Self-Govern</span></h3>
+  <p class="sum">Enxames de agentes dependem de infraestrutura compartilhada que tamb&#233;m permite m&#225; conduta coletiva; o trabalho investiga governan&#231;a dentro desses canais.</p>
+  <p class="why"><span>Para produto</span>Relevante para sistemas multiagente em que coordena&#231;&#227;o e controle precisam andar juntos.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a><a class="card" href="https://arxiv.org/abs/2612.07780" target="_blank" rel="noopener noreferrer">
+  <div class="meta"><span class="tag">Pesquisa</span><span>arXiv</span><span>04/12</span></div>
+  <h3><span class="pt">Agentes de uso de computador e acessibilidade para usu&#225;rios cegos</span><span class="en" lang="en">When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction</span></h3>
+  <p class="sum">Avalia&#231;&#227;o centrada em humanos de como agentes de uso de computador atendem usu&#225;rios de leitores de tela em aplicativos visualmente complexos.</p>
+  <p class="why"><span>Para produto</span>Exp&#245;e falhas de acessibilidade que afetam produtos baseados em agentes de interface.</p>
+  <span class="go" aria-hidden="true">Ler original &#8599;</span>
+</a></div>
+  </section>
+  <section aria-labelledby="h-sec"><div class="section-h"><h2 id="h-sec">Radar</h2><small>leitura r&aacute;pida</small></div>
+    <ul class="list"><li><a href="https://arxiv.org/abs/2612.07331" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Seguran&#231;a</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Suspeita do usu&#225;rio persiste ap&#243;s jailbreak recusado, via circuito neural</span><span class="en" lang="en">Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models</span><span class="note">Rastreia o efeito em oito modelos de pesos abertos.</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07614" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Seguran&#231;a</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Modifica&#231;&#245;es simples nos dados de treino aumentam a persist&#234;ncia de backdoors</span><span class="en" lang="en">Simple Training Data Modifications Improve AI Backdoor Persistence</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07560" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Agentes</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Agente de reparo independente aprendido com rollouts contrafactuais</span><span class="en" lang="en">Learning an Independent Repair Agent from Counterfactual Rollouts</span><span class="note">Separa resolver a tarefa de corrigir erros em cascata.</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07066" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
+  <span class="ltitle"><span class="pt">PaRe: reamostragem para RL de agentes mais eficiente</span><span class="en" lang="en">PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07503" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Agentes</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Mem&#243;ria recuper&#225;vel para agentes LLM colaborativos (CORE-MAS)</span><span class="en" lang="en">CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07498" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Agentes</span>arXiv</span>
+  <span class="ltitle"><span class="pt">JoyTwin: agir enquanto pensa em jogos 3D em tempo real</span><span class="en" lang="en">JoyTwin: Acting While Thinking in Real-Time 3D Games</span><span class="note">Agente ass&#237;ncrono de dois sistemas: racioc&#237;nio e rea&#231;&#227;o.</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07408" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Seguran&#231;a</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Avaliando o Jev em modera&#231;&#227;o de LLM e guardrails em cascata</span><span class="en" lang="en">Evaluating Jev for LLM Moderation and Cascaded Guardrails</span><span class="note">Comparado com Llama Guard 4 e Qwen3Guard.</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07874" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Modelos de linguagem gerais preveem efeitos de variantes moleculares</span><span class="en" lang="en">General-purpose language models predict variant effects across molecular systems</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07299" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Infra</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Modelos leves para resolu&#231;&#227;o de entidades em IoT na borda</span><span class="en" lang="en">Lightweight Language Models for Entity Resolution to Smart Data Models</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07139" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Modelos de s&#233;ries temporais est&#227;o prontos para produ&#231;&#227;o? Benchmark UseCast</span><span class="en" lang="en">Are Time Series Foundation Models Ready for Real-World Deployment?</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07771" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Produto</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Relat&#243;rio t&#233;cnico do Agent One: plataforma de imagem m&#233;dica com IA</span><span class="en" lang="en">Agent One Technical Report</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li><li><a href="https://arxiv.org/abs/2612.07885" target="_blank" rel="noopener noreferrer">
+  <span class="lmeta"><span class="tag tag--sm">Pesquisa</span>arXiv</span>
+  <span class="ltitle"><span class="pt">Agentes de topo no ARC-AGI-2 e 3: sem bala de prata</span><span class="en" lang="en">No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents</span></span>
+  <span class="ldate">04/12 &#8599;</span>
+</a></li></ul>
+  </section>
+</main>
+<footer><div class="wrap cols">
+  <div><strong>Gerado em</strong> 07/12/2026 08:08<br>Tradu&ccedil;&otilde;es e resumos gerados por IA &middot; clique em qualquer item para abrir a fonte original.</div>
+  <div><strong>Fontes utilizadas</strong><ul><li><span class="dot dot--ok"></span><a href="https://arxiv.org/list/cs.AI/recent" target="_blank" rel="noopener noreferrer">arXiv cs.AI</a> <span class="muted">(ok &middot; listagem de 07/12/2026)</span></li><li><span class="dot dot--falhou"></span><a href="https://venturebeat.com/category/ai/" target="_blank" rel="noopener noreferrer">VentureBeat AI</a> <span class="muted">(falhou &middot; RSS s&#243; com itens antigos/patrocinados; WebFetch bloqueado por rate limit)</span></li></ul></div>
+</div></footer>
+<script>(function(){var b=document.querySelector('.toggle');if(!b)return;b.addEventListener('click',function(){var on=document.body.classList.toggle('show-en');b.setAttribute('aria-pressed',on);b.innerHTML=on?'Ver em portugu&ecirc;s':'Ver original (EN)';});})();</script></body>
+</html>
